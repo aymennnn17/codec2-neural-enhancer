@@ -1,0 +1,18 @@
+# Environments
+venv/
+*.pyc
+__pycache__/
+
+# Audio data (regeneratable via scripts)
+data/raw/
+data/clean_8k/
+data/codec2/
+data/aligned/
+data/split/
+data/_tmp/
+data/pairs/
+experiments/*.wav
+
+# OS/editor junk
+.DS_Store
+.vscode/
