@@ -16,3 +16,9 @@ experiments/*.wav
 # OS/editor junk
 .DS_Store
 .vscode/
+
+# Model checkpoints (large binary files, not suited for git)
+checkpoints/
+
+# All experiment outputs (audio tests, listening checks)
+experiments/
